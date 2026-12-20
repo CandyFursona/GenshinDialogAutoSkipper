@@ -1,0 +1,2 @@
+# GenshinDialogAutoSkipper
+meme
